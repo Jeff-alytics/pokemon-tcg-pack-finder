@@ -1,7 +1,7 @@
 {
   "_meta": {
     "description": "Scraped pricing data — updated by the pipeline",
-    "last_updated": "2026-12-25 17:43 UTC",
+    "last_updated": "2026-12-26 03:00 UTC",
     "scraper_version": "2.1.0",
     "sources": [
       "tcgplayer",
